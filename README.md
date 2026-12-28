@@ -22,7 +22,6 @@
 - 🤖 I teach **Generative AI and Agentic AI**: LLMs, RAG and AI Agents
 - 🛠️ My training is built on **real-world projects**, with study materials, hands-on tasks and interview preparation
 - 💼 I also have freelancing experience as a Python developer
-- 🌱 I'm currently learning **TypeScript**
 - 📫 Reach me at **vasukumarpalani@gmail.com**
 
 ## 🎯 What I Teach
